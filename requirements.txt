@@ -6,7 +6,7 @@ langchain==0.3.25
 langchain-core==0.3.75
 langchain-community==0.3.24
 langchain-groq==0.3.8
-langchain-voyageai==0.2.0
+langchain-voyageai==0.4.1
 langchain-text-splitters==0.3.8
 langchain-pinecone==0.2.8
 pinecone==6.0.2
